@@ -158,11 +158,11 @@ const CHECKS = {
       html: document.documentElement.outerHTML,
       cards: await (await fetch('/js/cards.js')).text(),
     }));
-    const want = 'Mehfil-e-Mangni of Rumaisa Ali';
+    const want = 'Mehfil-e-Mangni of Mohammed Owaisuddin';
     expect(r.title === want, `title is "${r.title}"`);
     expect(r.og === want, `og:title is "${r.og}"`);
-    expect(JSON.stringify(r.hero) === JSON.stringify(['Rumaisa Ali', '&', 'Mohammed Owaisuddin']), `welcome names ${JSON.stringify(r.hero)}`);
-    expect(JSON.stringify(r.persons) === JSON.stringify(['Rumaisa Ali', 'Mohammed Owaisuddin']), `card names ${JSON.stringify(r.persons)}`);
+    expect(JSON.stringify(r.hero) === JSON.stringify(['Mohammed Owaisuddin']), `welcome names ${JSON.stringify(r.hero)}`);
+    expect(JSON.stringify(r.persons) === JSON.stringify(['Mohammed Owaisuddin']), `card names ${JSON.stringify(r.persons)}`);
     expect(r.parents[0]?.includes('Daughter of Mr. & Mrs. Mohammed Asif Ali'), `first parents line "${r.parents[0]}"`);
     expect(r.parents.at(-1)?.includes('Son of Mr. & Mrs. Mohammed Nazeeruddin'), `last parents line "${r.parents.at(-1)}"`);
     for (const bad of ['Danishuddin', 'Ruknuddin', '86886', 'of Mohammed Owaisuddin']) {

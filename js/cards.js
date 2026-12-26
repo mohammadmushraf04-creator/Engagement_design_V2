@@ -6,12 +6,12 @@ import { LAYOUT } from './layout.js';
 import { primeAudio } from './fireworks.js';
 
 export const EVENT = {
-  title: 'Mehfil-e-Mangni of Rumaisa Ali',
+  title: 'Mehfil-e-Mangni of Mohammed Owaisuddin',
   start: '2027-01-07T21:00:00+05:30',
   startUTC: '20270107T153000Z',
   endUTC: '20270107T183000Z',
   location: 'Rhodium 7 Convention Hall, Pillar No. 245, Rajendra Nagar, Hyderabad',
-  details: 'With the blessings of Allah, you are cordially invited to the Mehfil-e-Mangni of Rumaisa Ali.',
+  details: 'With the blessings of Allah, you are cordially invited to the Mehfil-e-Mangni of Mohammed Owaisuddin.',
 };
 
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
@@ -174,7 +174,7 @@ function setupActions({ onReplay }) {
 
   const url = location.href.split(/[?#]/)[0];
   document.getElementById('share-btn').addEventListener('click', async () => {
-    const data = { title: EVENT.title, text: 'You are invited to the Mehfil-e-Mangni of Rumaisa Ali', url };
+    const data = { title: EVENT.title, text: 'You are invited to the Mehfil-e-Mangni of Mohammed Owaisuddin', url };
     if (navigator.share) {
       try { await navigator.share(data); } catch { /* dismissed */ }
       return;
