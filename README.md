@@ -1,6 +1,6 @@
 # Mehfil-e-Mangni — 3D invitation
 
-A 3D engagement invitation website for **Mohammed Owaisuddin & Rumaisa Ali**, sent from the groom's side.
+A 3D engagement invitation website for **Mohammed Owaisuddin & Rumaisa Ali**, sent from the groom's side (Owaisuddin first everywhere).
 Thursday, 7 January 2027, 9:00 PM, Rhodium 7 Convention Hall, Pillar No. 245, Rajendra Nagar, Hyderabad.
 
 Static site: plain HTML, CSS and ES modules, with no build step. three.js r187 and GSAP 3.15.1 are vendored in `vendor/`.

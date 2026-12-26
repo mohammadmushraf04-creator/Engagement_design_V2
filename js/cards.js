@@ -156,7 +156,7 @@ function setupActions({ onReplay }) {
   if (apple) {
     const ics = [
       'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Mehfil-e-Mangni//Invitation//EN', 'BEGIN:VEVENT',
-      'UID:mehfil-e-mangni-20270107-rumaisa-owaisuddin', 'DTSTAMP:20261218T000000Z',
+      'UID:mehfil-e-mangni-20270107-owaisuddin-rumaisa', 'DTSTAMP:20261218T000000Z',
       `DTSTART:${EVENT.startUTC}`, `DTEND:${EVENT.endUTC}`,
       `SUMMARY:${EVENT.title}`, `LOCATION:${EVENT.location.replace(/,/g, '\\,')}`,
       `DESCRIPTION:${EVENT.details.replace(/,/g, '\\,')}`, 'END:VEVENT', 'END:VCALENDAR',
